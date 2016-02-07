@@ -23,7 +23,7 @@ Notice here that it asked us to enter a pass phrase.  In my lab testing I always
 
 ![](http://i1.wp.com/www.dasblinkenlichten.com/wp-content/uploads/2014/11/image_thumb3.png?resize=713%2C180)
 
-Notice that the key has some additional information tacked onto the end.  In my case, that’s ‘jon@tools.interubernet.local’.  This is NOT part of the key and should not be provided as part of the cloud-config.  The rest of the file should be provided though.  In my case, the relevant piece of the cloud-config file would look like this…
+Notice that the key has some additional information tacked onto the end.  In my case, that’s ‘ramakrishna@coreos01.local’.  This is NOT part of the key and should not be provided as part of the cloud-config.  The rest of the file should be provided though.  In my case, the relevant piece of the cloud-config file would look like this…
 
 ![](http://i0.wp.com/www.dasblinkenlichten.com/wp-content/uploads/2014/11/image_thumb4.png?resize=491%2C106)
 
