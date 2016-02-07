@@ -1,1 +1,1 @@
-Welcome to the CoreOS wiki!
+Welcome to the CoreOS Installation wiki!
